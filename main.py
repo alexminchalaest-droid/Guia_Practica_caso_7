@@ -1,5 +1,7 @@
-from controlador import ControladorFerreteria
+#Caso Practico 7
+
+#Alex Minchala
+#David Tenesaca
 
 
-if __name__ == "__main__":
-    ControladorFerreteria().iniciar()
+
