@@ -3,9 +3,9 @@ from vista import VistaFerreteria
 
 
 class ControladorFerreteria:
-    def __init__(self):
-        self.modelo = Ferreteria()
-        self.vista = VistaFerreteria()
+    def __init__(self, modelo, vista):
+        self.modelo = modelo
+        self.vista = vista
 
     def iniciar(self):
         while True:
