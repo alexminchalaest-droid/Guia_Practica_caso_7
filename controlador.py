@@ -1,7 +1,3 @@
-from modelo import Ferreteria
-from vista import VistaFerreteria
-
-
 class ControladorFerreteria:
     def __init__(self, modelo, vista):
         self.modelo = modelo
