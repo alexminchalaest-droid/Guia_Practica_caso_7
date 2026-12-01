@@ -1,0 +1,5 @@
+1,Martillo,8.50,20
+2,Caja de clavos,2.25,50
+3,Cinta métrica,4.00,15
+4,juan,12.00,0
+5,12,12.00,12

@@ -18,6 +18,7 @@ class ControladorFerreteria:
                         self.vista.mostrar_error(str(error))
                 elif opcion == "2":
                     self.vista.mostrar_productos(self.modelo.productos)
+                    print(f"======================== Lista mostrada correctamente ========================")
                 elif opcion == "3":
                     codigo = self.vista.pedir_codigo()
                     cantidad = self.vista.pedir_cantidad()
